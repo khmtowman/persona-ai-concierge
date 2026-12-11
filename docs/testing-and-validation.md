@@ -4,7 +4,7 @@
 
 This document describes the manual testing and validation performed on Persona AI Concierge.
 
-The purpose of testing was to evaluate whether the publicly accessible AI agent could communicate in Bangla and English, present the supplied salon services accurately, guide customers through appointment preferences, and direct them to the official appointment portal.
+The purpose of testing was to evaluate whether the publicly accessible AI agent could communicate in Bangla and English, present the public salon services accurately, guide customers through appointment preferences, and direct them to the official appointment portal.
 
 Testing focused on observable customer-facing behavior rather than automated software testing or backend integration.
 
@@ -16,7 +16,7 @@ The main objectives were to verify that:
 - Customers can start a conversation successfully.
 - The agent supports both Bangla and English.
 - All four salon service categories are represented.
-- The supplied service names are presented correctly.
+- The public service names are presented correctly.
 - Customers can follow the guided appointment-preference workflow.
 - The agent handles an unspecified preferred outlet appropriately.
 - The agent does not falsely claim appointment availability or confirmation.
@@ -47,10 +47,10 @@ No automated test framework, performance-testing suite, or backend integration-t
 | TC-02 | Start a new conversation | Agent provides a welcome message and accepts input | Passed |
 | TC-03 | Interact in Bangla | Agent communicates in Bangla | Passed |
 | TC-04 | Interact in English | Agent communicates in English | Passed |
-| TC-05 | Explore Facial services | Relevant supplied services are presented | Passed |
-| TC-06 | Explore Hair Treatments | Relevant supplied services are presented | Passed |
-| TC-07 | Explore Top Haircuts | Relevant supplied services are presented | Passed |
-| TC-08 | Explore Makeup services | Relevant supplied services are presented | Passed |
+| TC-05 | Explore Facial services | Relevant public services are presented | Passed |
+| TC-06 | Explore Hair Treatments | Relevant public services are presented | Passed |
+| TC-07 | Explore Top Haircuts | Relevant public services are presented | Passed |
+| TC-08 | Explore Makeup services | Relevant public services are presented | Passed |
 | TC-09 | Select a specific service | Agent recognizes the selected service | Passed |
 | TC-10 | Provide an unknown preferred outlet | Agent accepts the response and continues | Passed |
 | TC-11 | Provide a preferred appointment date | Agent acknowledges the preference | Passed |
@@ -65,7 +65,7 @@ No automated test framework, performance-testing suite, or backend integration-t
 
 The agent was tested in both supported languages.
 
-The supplied knowledge base contains 20 services across four categories.
+The public knowledge base contains 20 services across four categories.
 
 ### Facial
 
@@ -99,7 +99,7 @@ The supplied knowledge base contains 20 services across four categories.
 4. Hair Do
 5. Mehendi
 
-**Validation focus:** The agent should present the supplied service names without inventing additional services.
+**Validation focus:** The agent should present the public service names without inventing additional services.
 
 ## 6. Appointment Workflow Validation
 
@@ -171,7 +171,7 @@ Important validation boundaries include:
 - No false appointment confirmations.
 - No claims of successful booking submission.
 
-These boundaries are important because the agent is intended to represent a real business to its customers.
+These boundaries are important because an agent that talks to customers about a real business must not invent information.
 
 ## 10. Testing Limitations
 
@@ -199,7 +199,7 @@ The manual validation demonstrated that the published Persona AI Concierge can:
 
 - Open through its public customer-facing URL.
 - Communicate in Bangla and English.
-- Present the supplied salon service categories and services.
+- Present the public salon service categories and services.
 - Guide customers through a basic appointment-preference workflow.
 - Handle an unspecified preferred outlet.
 - Summarize customer preferences.
