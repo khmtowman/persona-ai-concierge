@@ -2,26 +2,26 @@
 
 ## 1. Introduction
 
-Persona AI Concierge is a bilingual AI-powered customer service and appointment-assistance agent developed for Persona, a beauty and salon business in Bangladesh.
+Persona AI Concierge is a bilingual AI-powered customer service and appointment-assistance agent built as a demo using the public information of Persona, a beauty and salon business in Bangladesh.
 
 The project was built using Agentplace, with GPT-6 Luna configured as its customer-facing AI model.
 
 The agent provides conversational assistance in Bangla and English, helping customers explore salon services, select their preferred options, communicate appointment preferences, and navigate the official appointment-request process.
 
-This project represents a practical implementation of Agentic AI and AI-assisted application development through a real-world business use case.
+This project represents a practical implementation of Agentic AI and AI-assisted application development through a demo based on a real business's public information.
 
 ## 2. Business Context
 
 Persona offers beauty and salon services across several categories.
 
-The project incorporates four owner-supplied service categories:
+The project incorporates four public service categories:
 
 - Facial Services
 - Hair Treatments
 - Top Haircuts
 - Makeup Services
 
-Each category contains five listed services, resulting in a knowledge base of 20 supplied service options.
+Each category contains five listed services, resulting in a knowledge base of 20 public service options.
 
 The agent uses this information to help customers navigate the service menu through natural conversation.
 
@@ -43,7 +43,7 @@ The primary goals were:
 
 1. Develop a functional AI-powered customer-service agent.
 2. Support both Bangla and English conversations.
-3. Integrate verified business service information.
+3. Integrate public business service information.
 4. Provide conversational service discovery.
 5. Implement structured appointment-preference collection.
 6. Guide customers to the official appointment portal.
@@ -72,7 +72,7 @@ Customers can communicate in Bangla or English. The agent follows the customer's
 
 ### 6.3 Service Discovery
 
-The agent presents the four available service categories and their supplied service names.
+The agent presents the four available service categories and their public service names.
 
 ### 6.4 Appointment Preference Collection
 
