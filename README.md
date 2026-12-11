@@ -1,7 +1,7 @@
 # 🤖 Persona AI Concierge — Bilingual AI Salon Assistant
 
 <p align="center">
-  <strong>A bilingual AI-powered customer service and appointment-assistance agent built for Persona, a beauty and salon business in Bangladesh.</strong>
+  <strong>A bilingual AI-powered customer service and appointment-assistance agent built as a demo using the public information of Persona, a beauty and salon business in Bangladesh.</strong>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ Persona AI Concierge addresses these needs through a bilingual conversational in
 
 - Build a practical AI-powered customer service assistant.
 - Support natural conversations in Bangla and English.
-- Integrate verified, owner-supplied business service information.
+- Integrate publicly available business service information.
 - Enable conversational service discovery and selection.
 - Design a guided appointment-preference workflow.
 - Provide a handoff to the official appointment portal.
@@ -61,7 +61,7 @@ Persona AI Concierge addresses these needs through a bilingual conversational in
 
 ### 2. Business Knowledge Integration
 
-The agent uses owner-supplied service information covering 20 services across four categories.
+The agent uses publicly available service information covering 20 services across four categories.
 
 **Facial Services**
 - Bright Nourishing Facial
@@ -94,7 +94,7 @@ The agent uses owner-supplied service information covering 20 services across fo
 ### 3. Conversational Service Discovery
 
 - Introduces the available service categories.
-- Presents the supplied service names.
+- Presents the public service names.
 - Helps customers select a specific service.
 - Avoids inventing unsupported treatment details or benefits.
 
@@ -142,7 +142,7 @@ The agent is designed to:
 | GPT-6 Luna | Customer-facing AI model |
 | Agentic AI | Conversational agent capabilities |
 | Prompt Engineering | Instructions and behavioral design |
-| Knowledge Integration | Persona's supplied business information |
+| Knowledge Integration | Persona's public business information |
 | Agent Skills | Salon-specific knowledge and UI interaction capabilities |
 | MCP / UI Interaction | Built-in customer-interface interaction capability |
 | Bangla & English | Bilingual conversational experience |
@@ -196,7 +196,7 @@ The agent underwent manual functional testing through its published customer-fac
 |---|---|
 | Language Support | Bangla and English conversations |
 | Service Discovery | Four service categories |
-| Service Knowledge | 20 supplied service names |
+| Service Knowledge | 20 public service names |
 | Service Selection | Conversational selection |
 | Appointment Guidance | Preference collection workflow |
 | Outlet Handling | Unknown outlet handled without invention |
