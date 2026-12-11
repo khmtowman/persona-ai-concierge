@@ -51,7 +51,7 @@ The project has two configured runtime skills:
 
 Provides business-specific knowledge and instructions, including:
 - Persona's service categories.
-- Owner-supplied service names.
+- Public service names.
 - Customer-service guidance.
 - Appointment-portal information.
 - Responsible-response rules.
@@ -64,14 +64,14 @@ This is a built-in interface capability, not an external Persona business-system
 
 ### 2.4 Business Knowledge
 
-The agent uses supplied Persona business information covering four service categories:
+The agent uses public Persona business information covering four service categories:
 
 1. Facial Services
 2. Hair Treatments
 3. Top Haircuts
 4. Makeup Services
 
-The knowledge includes 20 supplied service names.
+The knowledge includes 20 public service names.
 
 The agent is instructed to avoid unsupported claims about pricing, ingredients, benefits, treatment suitability, availability and results.
 
